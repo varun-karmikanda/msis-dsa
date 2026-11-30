@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1795965015 source:c:\users\varunkarmikanda\msis\sem1\dsa\dsa\bst\bst.c
+	"bst.h"
+	<stddef.h>
+
+1795965057 source:c:\users\varunkarmikanda\msis\sem1\dsa\dsa\bst\main.c
+	<stdio.h>
+	<stdlib.h>
+	<assert.h>
+	"bst.h"
+
+1795965015 c:\users\varunkarmikanda\msis\sem1\dsa\dsa\bst\bst.h
+	<stdint.h>
+

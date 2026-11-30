@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1796024762 source:c:\users\varunkarmikanda\msis\sem1\dsa\dsa\searching\main.c
+	<stdio.h>
+	<stdlib.h>
+	"searching.h"
+
+1796024624 source:c:\users\varunkarmikanda\msis\sem1\dsa\dsa\searching\searching.c
+	"searching.h"
+
+1796024295 c:\users\varunkarmikanda\msis\sem1\dsa\dsa\searching\searching.h
+	<stdint.h>
+

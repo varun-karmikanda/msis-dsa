@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1796040390 source:c:\users\varunkarmikanda\msis\sem1\dsa\dsa\sll\main.c
+	<stdio.h>
+	<stdlib.h>
+	<assert.h>
+	"sll.h"
+
+1796040401 source:c:\users\varunkarmikanda\msis\sem1\dsa\dsa\sll\sll.c
+	<stddef.h>
+	"sll.h"
+
+1796040325 c:\users\varunkarmikanda\msis\sem1\dsa\dsa\sll\sll.h
+	<stdint.h>
+	<stdbool.h>
+
