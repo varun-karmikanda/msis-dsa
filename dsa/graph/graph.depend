@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1796017427 source:c:\users\varunkarmikanda\msis\sem1\dsa\dsa\graph\main.c
+	<stdio.h>
+	<stdlib.h>
+	"graph.h"
+
+1796016506 source:c:\users\varunkarmikanda\msis\sem1\dsa\dsa\graph\graph.c
+	<stdint.h>
+	<stddef.h>
+	"graph.h"
+
+1796016506 c:\users\varunkarmikanda\msis\sem1\dsa\dsa\graph\graph.h
+	<stdint.h>
+

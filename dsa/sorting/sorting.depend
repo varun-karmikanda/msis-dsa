@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1796023816 source:c:\users\varunkarmikanda\msis\sem1\dsa\dsa\sorting\main.c
+	<stdio.h>
+	<stdlib.h>
+	"sorting.h"
+
+1796023792 source:c:\users\varunkarmikanda\msis\sem1\dsa\dsa\sorting\sorting.c
+	"sorting.h"
+
+1796020177 c:\users\varunkarmikanda\msis\sem1\dsa\dsa\sorting\sorting.h
+	<stdint.h>
+
